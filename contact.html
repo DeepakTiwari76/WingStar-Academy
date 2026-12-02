@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us | WingStar Academy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact-us">
+  <main>
+    <section class="page-hero">
+      <div>
+        <h1>Contact Us</h1>
+        <p>Speak with our team and plan your career pathway</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-list reveal">
+          <div class="info-card">
+            <h3>Primary Location</h3>
+            <p>Mathura, Uttar Pradesh — 281004</p>
+          </div>
+          <div class="info-card">
+            <h3>Main Branch</h3>
+            <p>NH 2, Krishna Nagar<br>Mathura, Uttar Pradesh — 281004</p>
+          </div>
+          <div class="info-card">
+            <h3>Phone</h3>
+            <p><a href="tel:+91 9355435695">9355435695</a></p>
+          </div>
+          <div class="info-card">
+            <h3>Email</h3>
+            <p><a href="mailto:info@wingstaracademy.com">info@wingstaracademy.com</a></p>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <h2>Send an Enquiry</h2>
+          <form id="contactPageForm" novalidate>
+            <div class="form-grid">
+              <label>Full Name
+                <input name="name" required placeholder="Enter your name">
+              </label>
+              <label>Phone Number
+                <input name="phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number">
+              </label>
+              <label>Email
+                <input type="email" name="email" placeholder="Email address">
+              </label>
+              <label>Course
+                <select name="course">
+                  <option>Aviation</option>
+                  <option>Air Hostess / Cabin Crew</option>
+                  <option>Airport Operations</option>
+                  <option>Hospitality</option>
+                  <option>Travel & Tourism</option>
+                </select>
+              </label>
+              <label class="full">Address
+                <input name="address" required placeholder="Enter your city / full address">
+              </label>
+              <label class="full">Message
+                <textarea name="message" placeholder="How can we help?"></textarea>
+              </label>
+              <button class="btn btn-primary full" type="submit">Submit Enquiry</button>
+            </div>
+            <div class="form-message" id="contactMessage">Thank you! Your enquiry has been submitted successfully.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
