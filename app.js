@@ -26,24 +26,23 @@ const header = `
           </svg>
           <span>9355435695</span>
         </a>
-        <a href="mailto:info@wingstaracademy.com" class="contact-item">
+        <a href="mailto:info.wingstaracademy@gmail.com" class="contact-item">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
           </svg>
-          <span>info@wingstaracademy.com</span>
+          <span>info.wingstaracademy@gmail.com</span>
         </a>
       </div>
 
       <div class="topbar-social">
-        
-        <a href="https://wa.me/91935545695" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-circle">
+        <a href="https://wa.me/919355435695" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-circle">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.51.08-1.16.11-1.87-.12-.43-.14-.99-.33-1.7-.64-3-1.3-4.96-4.33-5.11-4.53-.15-.2-1.22-1.62-1.22-3.09 0-1.47.77-2.19 1.04-2.49.27-.3.6-.37.8-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.39-.45.53-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.65-.07.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.74.82 2.04.97.3.15.5.22.57.35.08.12.08.72-.16 1.4z"/>
           </svg>
         </a>
       </div>
     </div>
-  </div>
+</div>
 
   <header class="header">
   <div class="container">
@@ -90,7 +89,7 @@ const footer = `
       <div>
         <h3>Mathura, Uttar Pradesh</h3>
         <p>NH 2, Krishna Nagar<br>Mathura, Uttar Pradesh — 281004</p>
-        <p>☎ [9355435695]<br>✉ info@wingstaracademy.com</p>
+        <p>☎ [9355435695]<br>✉ info.wingstaracademy@gmail.com</p>
       </div>
     </div>
     <div class="footer-bottom">© 2020 WingStar Academy. All Rights Reserved.</div>
@@ -99,7 +98,7 @@ const footer = `
 
   <div class="floating-actions">
     <button class="open-modal">Courses Enquiry Now</button>
-    <a href="mailto:info@wingstaracademy.com">✉ Chat</a>
+    <a href="mailto:info.wingstaracademy@gmail.com">✉ Chat</a>
     <a href="tel:+91 9355435695">☎ Call Us</a>
   </div>
 `;
